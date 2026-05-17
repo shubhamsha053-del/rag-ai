@@ -1,0 +1,15 @@
+videos/
+audios/
+jsons/
+newjsons/
+index_store/
+secret.key
+ngrok.exe
+ffmpeg-master-latest-win64-gpl-shared/
+whisper/
+__pycache__/
+*.pyc
+*.mp3
+*.webm
+*.pkl
+*.index
